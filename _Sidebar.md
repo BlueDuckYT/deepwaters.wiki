@@ -1,3 +1,0 @@
-* [Home](/)
-* Biomes
-  * Coral Fields
